@@ -1,6 +1,11 @@
 # 预览副本（构建产物另有一份 麻将教学.html 入库）
 mj.html
 
+# 桌面版：依赖、打包产物、构建时同步进来的页面副本
+desktop/node_modules/
+desktop/dist/
+desktop/app/index.html
+
 # 编辑器/系统杂物
 .DS_Store
 Thumbs.db

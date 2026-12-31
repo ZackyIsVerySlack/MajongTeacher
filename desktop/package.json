@@ -1,0 +1,44 @@
+{
+  "name": "mahjong-teacher",
+  "version": "1.0.0",
+  "description": "广东一百张 · 麻将教学（桌面版）",
+  "author": "Zacky",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "sync": "node -e \"require('fs').copyFileSync('../麻将教学.html','app/index.html')\"",
+    "build": "npm run sync && electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.zacky.mahjongteacher",
+    "productName": "MahjongTeacher",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "app/**/*"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "MahjongTeacher-${version}-portable.exe"
+    },
+    "portable": {
+      "unicode": true
+    }
+  }
+}
