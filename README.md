@@ -2,7 +2,10 @@
 
 单文件网页（`麻将教学.html`）。双击就能跑，不需要服务器、不联网。
 
-在线版：<https://scn0mnseew85.doubao.link/app/app_17n0fwhasc0>
+- 在线版：<https://scn0mnseew85.doubao.link/app/app_17n0fwhasc0>
+- 桌面版（Windows x64 便携 exe，双击即用、无需安装）：<https://github.com/ZackyIsVerySlack/MajongTeacher/releases/latest>
+  - 没有代码签名，首次运行 SmartScreen 会拦一下：点「更多信息」→「仍要运行」。
+  - 不想下 exe 就下仓库里的 `麻将教学.html`，用浏览器打开，功能完全一样。
 
 ## 规则口径
 
@@ -29,9 +32,10 @@ src/style.css      样式
 src/template.html  外壳
 tests/rules.test.mjs 规则测试（node tests/rules.test.mjs）
 tools/             标定与自查脚本
+desktop/           桌面版（Electron 外壳，见 desktop/README.md）
 ```
 
-改完源码跑 `node build.mjs` 重新生成单文件。
+改完源码跑 `node build.mjs` 重新生成单文件；桌面版 `cd desktop; npm run build` 会先同步再打包。
 
 ## 教学模式
 
