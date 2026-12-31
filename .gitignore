@@ -1,0 +1,7 @@
+# 预览副本（构建产物另有一份 麻将教学.html 入库）
+mj.html
+
+# 编辑器/系统杂物
+.DS_Store
+Thumbs.db
+*.log
